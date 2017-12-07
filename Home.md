@@ -48,7 +48,7 @@ Since it does not bring its own discoverer, AIA need to **add manually a new Ana
 | .per           | Screen definition                       |
 
 ## Source preparation and analysis configuration instructions
-none. Informix 4GL source files will be analyzed where there live.
+none. Informix 4GL source files will be analyzed where they live.
 
 
 ## Analysis processing
@@ -91,7 +91,6 @@ Custom objects will be created in Analysis Service as follow:
 | 7           |          | INFORMIX4GL_Screen        |
 | 10          |          | INFORMIX4GL_Globals       |
 
-<metaModel file_level="builtin" file_no="100">  **to be changed** --> new ID range.
 
 
 ## List of links between custom objects
@@ -112,7 +111,7 @@ No quality rules will be visible in CAST Dashboards for the current version.
 
 # Known issues
 
-- Hierarchy display in Enlighten
+- none reported
 
 
 # Limitations and potential enhancements
