@@ -112,10 +112,11 @@ No quality rules will be visible in CAST Dashboards for the current version.
 
 # Known issues
 
-- TBD
+- Hierarchy display in Enlighten
 
 
 # Limitations and potential enhancements
 
+- Add links to and from SCREEN (forms) to the Program or Function using it. See sample 3 at [4GL on Wikipedia](https://fr.wikipedia.org/wiki/4GL)
 - Add quality rules from existing Informix 4GL development best practices and cross-technologies best practices
 
