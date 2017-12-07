@@ -1,0 +1,115 @@
+Welcome to the com.castsoftware.uc.informix4gl wiki!
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+The extension is published under GNU LGPL v3 open source license
+
+# Introduction
+This extension adds support for **Informix 4GL** language. This does not include the server part, that should be analyzed with another mean, usually the standard SQL Analyzer.
+
+# In what situation should you install this extension?
+When your application is built with Informix 4GL language and you to compute transactions and/or use Enlighten for knowledge discovery activities.
+
+# Informix 4GL versions compatibility
+
+This extension is compatible with following versions of Informix 4GL :
+
+| Informix 4GL version   | Supported | Comment |
+| -----------------------|:---------:|:--------|
+| all versions          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+
+
+
+# CAST AIP compatibility
+
+This extension is compatible with all AIP versions from 7.3.6 to 8.2.7, and will be also in future versions.
+It relies on Universal Analyzer and Extension SDK.
+
+# Supported DBMS servers
+
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS2 | Oracle | Microsoft |
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
+
+# Configuration instructions
+
+Once registered, this extension is integrated to the normal process of a Universal analysis.
+Since it does not bring its own discoverer, AIA need to **add manually a new Analysis Unit**, for Universal Analyzer, and select Informix 4GL language as well as root of source files.
+
+<add a screen-shot of CMS for AU creation>
+
+
+# Operation instructions
+
+## Source preparation and analysis configuration instructions
+none. Informix 4GL source files will be analyzed where there live.
+
+
+## Analysis processing
+
+Analysis will be conducted as follow:       
+* The UA engine will run on the selected source code, and save Informix 4GL objects in the Analysis Service.
+  * This task produces a log file, important to check.            
+     
+
+## Checks to be performed upon analysis
+
+As for any analysis, the following checks must be performed in order to ensure correct results:       
+* Check the logs described above:
+  * Errors should be fixed.
+  * Warning messages should be explained or fixed        
+Following Warning message is harmless (and expected): you should ignore them         
+> Warning	MODULMSG ; Job execution	An unnamed object of type 'XXXXX' has been detected         
+
+* Check Analysis Unit content
+  * Check at least that the number of Informix 4GL Program is equal with the DMT package content (number of .4gl files)
+  * Check that you have a decent number of Informix 4GL Function if you have the program sour file declare functions.
+In case of mismatch, there is likely a parsing error.
+    
+Sample AU content:
+
+<add a screen-shot of CMS for AU content>
+
+
+# What results can you expect?
+
+Custom objects will be created in Analysis Service as follow:
+
+## List of custom objects
+| rid         | icon     | Custom object type        | 
+| ------------|:--------:|:--------------------------|
+| 9           |          | INFORMIX4GL_Program       |
+| 8           |          | INFORMIX4GL_Main          |
+| 5           |          | INFORMIX4GL_Function      |
+| 6           |          | INFORMIX4GL_Menu          |
+| 7           |          | INFORMIX4GL_Screen        |
+| 10          |          | INFORMIX4GL_Globals       |
+
+<metaModel file_level="builtin" file_no="100">  **to be changed** --> new ID range.
+
+
+## List of links between custom objects
+| link type       | Caller type           | Callee type          | Comment                                              | 
+| ----------------|:----------------------|:---------------------|:-----------------------------------------------------|
+| callPerformlink | INFORMIX4GL_Program   | INFORMIX4GL_Program  |                                                      |
+| calllink        | INFORMIX4GL_Function  | INFORMIX4GL_Function |                                                      |
+| includelink     | INFORMIX4GL_Program   | INFORMIX4GL_Globals  |                                                      |
+
+## Sample graphical view in Enlighten
+
+<add a representative GV screen-shot here>
+
+
+No quality rules will be visible in CAST Dashboards for the current version.
+
+
+
+# Known issues
+
+- TBD
+
+
+# Limitations and potential enhancements
+
+- Add quality rules from existing Informix 4GL development best practices and cross-technologies best practices
+
