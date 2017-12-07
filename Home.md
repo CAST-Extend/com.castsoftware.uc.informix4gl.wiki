@@ -6,7 +6,7 @@ The extension is published under GNU LGPL v3 open source license
 This extension adds support for **Informix 4GL** language. This does not include the server part, that should be analyzed with another mean, usually the standard SQL Analyzer.
 
 # In what situation should you install this extension?
-When your application is built with Informix 4GL language and you to compute transactions and/or use Enlighten for knowledge discovery activities.
+When your application is built with Informix 4GL language and you want to compute transactions and/or use Enlighten for knowledge discovery activities.
 
 # Informix 4GL versions compatibility
 
@@ -40,6 +40,12 @@ Since it does not bring its own discoverer, AIA need to **add manually a new Ana
 
 
 # Operation instructions
+
+## List of file extensions for source code delivery
+| file extension | Description                             | 
+| ---------------|:----------------------------------------|
+| .4gl           | Program definition, main and functions  |
+| .per           | Screen definition                       |
 
 ## Source preparation and analysis configuration instructions
 none. Informix 4GL source files will be analyzed where there live.
