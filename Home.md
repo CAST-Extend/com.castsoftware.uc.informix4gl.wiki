@@ -90,7 +90,7 @@ Custom objects will be created in Analysis Service as follow:
 | 6           |          | INFORMIX4GL_Menu               |
 | 7           |          | INFORMIX4GL_Screen             |
 | 10          |          | INFORMIX4GL_Globals            |
-| N/A         |          | SQL Named Query                |
+| N/A         |   ![SQL Named Query](https://github.com/CAST-Extend/com.castsoftware.uc.informix4gl/blob/master/SQLNamedQuery.png)       | SQL Named Query                |
 
 
 
