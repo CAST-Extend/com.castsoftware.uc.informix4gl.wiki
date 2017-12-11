@@ -82,14 +82,15 @@ Sample AU content:
 Custom objects will be created in Analysis Service as follow:
 
 ## List of custom objects
-| rid         | icon     | Custom object type        | 
-| ------------|:--------:|:--------------------------|
-| 9           |          | INFORMIX4GL_Program       |
-| 8           |          | INFORMIX4GL_Main          |
-| 5           |          | INFORMIX4GL_Function      |
-| 6           |          | INFORMIX4GL_Menu          |
-| 7           |          | INFORMIX4GL_Screen        |
-| 10          |          | INFORMIX4GL_Globals       |
+| rid         | icon     | Custom/Standard object type    | 
+| ------------|:--------:|:-------------------------------|
+| 9           |          | INFORMIX4GL_Program            |
+| 8           |          | INFORMIX4GL_Main               |
+| 5           |          | INFORMIX4GL_Function           |
+| 6           |          | INFORMIX4GL_Menu               |
+| 7           |          | INFORMIX4GL_Screen             |
+| 10          |          | INFORMIX4GL_Globals            |
+| N/A         |          | SQL Named Query                |
 
 
 
