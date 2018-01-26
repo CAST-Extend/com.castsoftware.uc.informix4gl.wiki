@@ -8,6 +8,18 @@ This extension adds support for **Informix 4GL** language. This does not include
 # In what situation should you install this extension?
 When your application is built with Informix 4GL language and you want to compute transactions and/or use Enlighten for knowledge discovery activities.
 
+# Use cases
+
+This extension provides the following support:
+* **Knowledge Discovery** : a green tick indicates that Impact Analysis within Enlighten is supported, as far as links accuracy permits
+* **Function Points (transactions)**: a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
+* **Sizing**: a green tick indicates that the quality model can measure technical sizes
+* **Quality**: a green tick indicates that a minimum set of Quality Rules exists
+
+| Knowledge Discovery | FP count  | Sizing | Quality |
+|:-------------------:|:---------:|:------:|:-------:|
+| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)| 
+
 # Informix 4GL versions compatibility
 
 This extension is compatible with following versions of Informix 4GL :
@@ -15,7 +27,6 @@ This extension is compatible with following versions of Informix 4GL :
 | Informix 4GL version   | Supported | Comment |
 | -----------------------|:---------:|:--------|
 | all versions          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
-
 
 
 # CAST AIP compatibility
