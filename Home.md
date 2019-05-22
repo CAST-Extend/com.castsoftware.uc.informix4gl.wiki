@@ -31,8 +31,8 @@ This extension is compatible with following versions of Informix 4GL :
 
 # CAST AIP compatibility
 
-This extension is compatible with all AIP versions from 7.3.6 to 8.2.7, and will be also in future versions.
-It relies on Universal Analyzer and Extension SDK.
+This extension is compatible with all AIP versions from 7.3.6 to 8.3.12, and will be also in future versions.
+It relies on Universal Analyzer and Extension SDK, the objects and links being created in extensions points analysis level and application level.
 
 # Supported DBMS servers
 
@@ -101,7 +101,7 @@ Custom objects will be created in Analysis Service as follow:
 | 6           |          | INFORMIX4GL_Menu               |
 | 7           |          | INFORMIX4GL_Screen             |
 | 10          |          | INFORMIX4GL_Globals            |
-| N/A         |   ![SQL Named Query](https://github.com/CAST-Extend/com.castsoftware.uc.informix4gl/blob/master/SQLNamedQuery.png)       | _SQL Named Query_ (removed in 1.0.8)  |
+| N/A         |   ![SQL Named Query](https://github.com/CAST-Extend/com.castsoftware.uc.informix4gl/blob/master/SQLNamedQuery.png)       | Created for each SQL statement identified |
 
 
 
@@ -130,4 +130,5 @@ No quality rules will be visible in CAST Dashboards for the current version.
 
 - Add links to and from SCREEN (forms) to the Program or Function using it. See sample 3 at [4GL on Wikipedia](https://fr.wikipedia.org/wiki/4GL)
 - Add quality rules from existing Informix 4GL development best practices and cross-technologies best practices
+- Add technical sizes, for each object type, for display in CED or HD.
 
