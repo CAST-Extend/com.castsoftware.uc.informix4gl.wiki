@@ -114,10 +114,11 @@ Custom objects will be created in Analysis Service as follow:
 
 ## Sample graphical view in Enlighten
 
-<add a representative GV screen-shot here>
+![Graphical view of Informix 4GL + SQL Analyzer analysis](https://github.com/CAST-Extend/com.castsoftware.uc.informix4gl/blob/master/Informix4GL_GV.png?raw=true)
 
 
-No quality rules will be visible in CAST Dashboards for the current version.
+No specific quality rules will be visible in CAST Dashboards for the current version.     
+However, the set of SQL common rules will be enabled thanks to the creation of SQL Named queries.     
 
 
 
