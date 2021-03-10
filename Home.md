@@ -96,11 +96,11 @@ Custom objects will be created in Analysis Service as follow:
 | rid         | icon     | Custom/Standard object type    | 
 | ------------|:--------:|:-------------------------------|
 | 9           | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.informix4gl/master/Configuration/Languages/INFORMIX4GL/res/INFORMIX4GLProgram.ICO" alt="Program" width="32" height="32">         | INFORMIX4GL_Program            |
-| 8           | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.informix4gl/master/Configuration/Languages/INFORMIX4GL/res/INFORMIX4GLMain.ICO" alt="Main" width="32" height="32">         | INFORMIX4GL_Main               |
+| 8           | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.informix4gl/master/Configuration/Languages/INFORMIX4GL/res/INFORMIX4GLMain.ico" alt="Main" width="32" height="32">         | INFORMIX4GL_Main               |
 | 5           | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.informix4gl/master/Configuration/Languages/INFORMIX4GL/res/INFORMIX4GLFunction.ico" alt="Function" width="32" height="32">| INFORMIX4GL_Function           |
-| 6           | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.informix4gl/master/Configuration/Languages/INFORMIX4GL/res/INFORMIX4GLMenu.ico" alt="Menu" width="32" height="32">| INFORMIX4GL_Menu               |
-| 7           | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.informix4gl/master/Configuration/Languages/INFORMIX4GL/res/INFORMIX4GLScreen.ico" alt="Screen" width="32" height="32">| INFORMIX4GL_Screen             |
-| 10          |<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.informix4gl/master/Configuration/Languages/INFORMIX4GL/res/INFORMIX4GLGlobals.ico" alt="Globals" width="32" height="32">| INFORMIX4GL_Globals            |
+| 6           | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.informix4gl/master/Configuration/Languages/INFORMIX4GL/res/INFORMIX4GLMenu.ICO" alt="Menu" width="32" height="32">| INFORMIX4GL_Menu               |
+| 7           | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.informix4gl/master/Configuration/Languages/INFORMIX4GL/res/INFORMIX4GLScreen.ICO" alt="Screen" width="32" height="32">| INFORMIX4GL_Screen             |
+| 10          |<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.informix4gl/master/Configuration/Languages/INFORMIX4GL/res/INFORMIX4GLGlobals.ICO" alt="Globals" width="32" height="32">| INFORMIX4GL_Globals            |
 | N/A         |   ![SQL Named Query](https://github.com/CAST-Extend/com.castsoftware.uc.informix4gl/blob/master/SQLNamedQuery.png)       | CAST_SQL_NamedQuery created for each SQL statement identified |
 
 
