@@ -45,9 +45,10 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 # Configuration instructions
 
 Once registered, this extension is integrated to the normal process of a Universal analysis.
-Since it does not bring its own discoverer, AIA need to **add manually a new Analysis Unit**, for Universal Analyzer, and select Informix 4GL language as well as root of source files.
+Since it does not bring its own discoverer, AIA need to **add manually a new Analysis Unit**, for Universal Analyzer, and select `INFORMIX4GL` language as well as root of source files.
+Note: on CMS, AIA need to **add manually a new Analysis Unit**, for Universal Analyzer, for `SQL` language, and targeting the folder containing the .sql files (DDL).   
 
-<add a screen-shot of CMS for AU creation>
+<TODO: add a screen-shot of CMS for AU creation>
 
 For Client/Server links, no configuration is required, since the SQL Analyzer will parse the client-side SQL Named Query' SQL statement, and create the appropriate links to server objects (table, views, procedures).   
 
@@ -151,4 +152,5 @@ However, the set of SQL common rules will be enabled thanks to the creation of S
 - Create log messages for analysis level and application level logs to set AIA expectations.    
 - Study other file extensions (*.4db, *.4pw, *.4pwcfg, *.4pwdb, ...)    
 - Detect and Report Warning if a SQL query is built with a dynamic approach that would make its resolution out of reach.     
+- Replace with open(file.get_path(), 'r') as f: with open_source_file() which autotdetects encoding.   (Is it available at analysis level ?)   
 
