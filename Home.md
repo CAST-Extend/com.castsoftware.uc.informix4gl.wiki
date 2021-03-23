@@ -137,7 +137,8 @@ However, the set of SQL common rules will be enabled thanks to the creation of S
 
 # Known issues
 
-- none reported
+- callLinks are not created when the called function is defined and implemented in a separate source file from the caller.    
+This is the case of a construct where foo_main.4gl is calling functions in foo.4gl.   This pattern is maybe due to Genero Studio (IDE that generates I4GL code).   
 
 
 # Limitations and potential enhancements
