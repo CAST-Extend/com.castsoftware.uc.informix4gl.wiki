@@ -157,6 +157,5 @@ This is the case of a construct where foo_main.4gl is calling functions in foo.4
 
 <a name="rn"></a>
 # Release Notes
-## Version 1.0.0
-Initial version created by Labs Community.
-
+## Version 1.0.11
+Added auto discoverer
