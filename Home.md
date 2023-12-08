@@ -48,6 +48,13 @@ Once registered, this extension is integrated to the normal process of a Univers
 Since it does not bring its own discoverer, AIA need to **add manually a new Analysis Unit**, for Universal Analyzer, and select `INFORMIX4GL` language as well as root of source files.
 Note: on CMS, AIA need to **add manually a new Analysis Unit**, for Universal Analyzer, for `SQL` language, and targeting the folder containing the .sql files (DDL).   
 
+Add the following lines in the code-scanner-config.xml file and restart Console services.
+
+    <discoverer extensionId="com.castsoftware.uc.informix4gl" dmtId="fourglfilediscoverer"
+
+                fileExtensions=".4gl;.per;.4GL;.PER;" label="Fourgl Files"/>
+
+
 <TODO: add a screen-shot of CMS for AU creation>
 
 For Client/Server links, no configuration is required, since the SQL Analyzer will parse the client-side SQL Named Query' SQL statement, and create the appropriate links to server objects (table, views, procedures).   
