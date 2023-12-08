@@ -155,3 +155,8 @@ This is the case of a construct where foo_main.4gl is calling functions in foo.4
 - Detect and Report Warning if a SQL query is built with a dynamic approach that would make its resolution out of reach.     
 - Replace with open(file.get_path(), 'r') as f: with open_source_file() which autotdetects encoding.   (Is it available at analysis level ?)   
 
+<a name="rn"></a>
+# Release Notes
+## Version 1.0.0
+Initial version created by Labs Community.
+
